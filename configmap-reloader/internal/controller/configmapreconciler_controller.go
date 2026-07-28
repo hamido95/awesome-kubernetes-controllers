@@ -165,13 +165,3 @@ func (r *ConfigmapReconcilerReconciler) SetupWithManager(mgr ctrl.Manager) error
 		Named("configmapreconciler").
 		Complete(r)
 }
-
-// add projected volumes too
-// 	1. teach me how to add indexer for my project.
-//	1. teach me how to add custom metrics for the controller
-//	2. teach me how to add webhook. for this i think i should create a new controller. right ? because webhook config is not a good choice for this project. right ?
-//	3. add custom health probes.
-//	4. add predicates to my project
-//	5. cache
-//	6. finalizers
-//	7. leader election
